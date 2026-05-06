@@ -183,6 +183,7 @@ SEND_REASONING_CONTENT_MODELS: list[str] = [
     "openrouter/minimax-m2",  # MiniMax-M2 via OpenRouter (interleaved thinking)
     "deepseek/deepseek-reasoner",
     "deepseek/deepseek-v4-flash",  # Dual-mode (Thinking/Non-Thinking)
+    "deepseek-v4",  # DeepSeek V4 Pro (Thinking mode)
 ]
 
 
